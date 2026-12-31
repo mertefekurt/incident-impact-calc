@@ -1,5 +1,7 @@
 # incident-impact-calc
 
+This project is now part of [recordlint](https://github.com/mertefekurt/recordlint) as `recordlint check incident-impact-calc`. This repository is archived.
+
 Check incident impact notes for missing users, duration, and revenue context.
 
 It is a small command-line checker with no dependencies. Give it a file of short, plain-language records and it reports the ones that match a known problem.
